@@ -12,6 +12,8 @@ The system covers the full data science lifecycle: data ingestion into a normali
 
 ---
 
+![Reported CreditIQ classifier metrics](assets/classification-performance.svg)
+
 ## Results
 
 | Metric | Value |
